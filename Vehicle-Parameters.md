@@ -1,12 +1,30 @@
+The simulation is based on iterative algorithms that update the physics state in small delta time steps.
+
 # Steering
 
 # Suspension
+
+The wheel suspension simulation uses a mass-spring-damper model:
+
+`Force = - Spring_Stiffness * Current_Displacement - Spring_Damper * Current_Velocity`
+
+The `Current_Displacement` is 0 when the suspension is fully decompressed. In a fully compressed state, the `Current_Displacement` is equal to the suspension `Travel_Distance`.
+
+The suspension parameters abstract from the mechanical construction and describe the resultant forces acting on the wheel.
+
+## Shock Absorber
+
+The shock absorber connects the wheel hub with the vehicle body.
+
+* **Spring Stiffness [N/m]** - The stiffness factor of the shock absorber spring. The force is proportional to the displacement.
+
+## Anti-Roll Bar
 
 # Brake
 
 * **Service [Nm]** - The torque of the service brake.
 * **Parking [Nm]** - The torque of the parking (hand) brake.
-* **System [enum]** - The brake system type: (0) - single, (1) - double.
+* **System [enum]** - The brake system type: (0) - single, (1) - double. In a _single system_, service and parking brakes are handled by one mechanism (eg., a disc). In a _double system_, service and parking brakes are handled independently (eg., by a disc and a drum).
 
 # Tyre
 
