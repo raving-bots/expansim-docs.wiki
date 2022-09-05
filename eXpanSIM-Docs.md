@@ -1,3 +1,1 @@
-# eXpanSIM Docs
-
-eXpanSIM documentation.
+**eXpanSIM** documentation.
