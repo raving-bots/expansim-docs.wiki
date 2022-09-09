@@ -21,6 +21,8 @@ The shock absorber connects the wheel hub with the vehicle body.
 * **Spring Stiffness [N/m]** - The stiffness factor of the shock absorber spring. The force is proportional to the displacement.
 * **Bump Damping [N/(m/s)]** - The bump damping ratio of the shock absorber damper.
 * **Rebound Damping [N/(m/s)]** - The rebound damping ratio of the shock absorber damper.
+* **Travel Distance [m]** - The distance of the vertical suspension travel (the stroke length).
+* **Offset Position [m]** - The vertical position of the shock absorber and wheel hub.
 
 ![](https://github.com/raving-bots/expansim-docs/blob/main/images/xsim_suspension_shock_absorber.png)
 
