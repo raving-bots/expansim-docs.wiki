@@ -2,7 +2,7 @@ The simulation is based on iterative algorithms that update the physics state in
 
 # Steering
 
-* **Base Angle [deg]** - The mean steering angle.
+* **Base Angle [deg]** - The mean steering angle between the steered wheels.
 * **Steering Ratio Curve [scale]** - The height of the steering ratio curve. It changes the steering progression/sensitivity around 0.
 * **Ackermann [%]** - The Ackermann steering geometry: 0% - all steered wheels have the same angle, 100% - all the turning radii of the wheels intersect at one point.
 
