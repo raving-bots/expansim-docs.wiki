@@ -19,8 +19,8 @@ The suspension parameters abstract from the mechanical construction and describe
 The shock absorber connects the wheel hub with the vehicle body.
 
 * **Spring Stiffness [N/m]** - The stiffness factor of the shock absorber spring. The force is proportional to the displacement.
-* **Bump Damping [N/(m/s)]** - The bump damping ratio of the shock absorber damper.
-* **Rebound Damping [N/(m/s)]** - The rebound damping ratio of the shock absorber damper.
+* **Bump Damping [N/(m/s)]** - The bump damping factor of the shock absorber damper.
+* **Rebound Damping [N/(m/s)]** - The rebound damping factor of the shock absorber damper.
 * **Travel Distance [m]** - The distance between minimum and maximum compression of the suspension.
 * **Position Offset [m]** - The vertical position of the shock absorber and wheel hub.
 
@@ -29,7 +29,7 @@ The shock absorber connects the wheel hub with the vehicle body.
 ## Anti-Roll Bar
 
 * **Stiffness [N/m]** - The stiffness factor of the anti-roll bar between connected wheels.
-* **Damping [N/(m/s)]** - The damping ratio of the anti-roll bar between connected wheels.
+* **Damping [N/(m/s)]** - The damping factor of the anti-roll bar between connected wheels.
 
 ![](https://github.com/raving-bots/expansim-docs/blob/main/images/xsim_suspension_anti-roll_bar.png)
 
