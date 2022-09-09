@@ -20,6 +20,8 @@ The shock absorber connects the wheel hub with the vehicle body.
 
 * **Spring Stiffness [N/m]** - The stiffness factor of the shock absorber spring. The force is proportional to the displacement.
 
+![](https://github.com/raving-bots/expansim-docs/blob/main/images/xsim_suspension_shock_absorber.png)
+
 ## Anti-Roll Bar
 
 # Brake
