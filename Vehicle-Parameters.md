@@ -28,6 +28,9 @@ The shock absorber connects the wheel hub with the vehicle body.
 
 ## Anti-Roll Bar
 
+* **Stiffness [N/m]** - The stiffness factor of the anti-roll bar between connected wheels.
+* **Damping [N/(m/s)]** - The damping ratio of the anti-roll bar between connected wheels.
+
 ![](https://github.com/raving-bots/expansim-docs/blob/main/images/xsim_suspension_anti-roll_bar.png)
 
 # Brake
