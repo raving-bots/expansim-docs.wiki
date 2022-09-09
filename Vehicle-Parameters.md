@@ -2,6 +2,8 @@ The simulation is based on iterative algorithms that update the physics state in
 
 # Steering
 
+![](https://github.com/raving-bots/expansim-docs/blob/main/images/xsim_steering_angle.png)
+
 # Suspension
 
 The wheel suspension simulation uses a mass-spring-damper model:
