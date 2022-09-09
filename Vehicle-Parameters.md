@@ -19,6 +19,8 @@ The suspension parameters abstract from the mechanical construction and describe
 The shock absorber connects the wheel hub with the vehicle body.
 
 * **Spring Stiffness [N/m]** - The stiffness factor of the shock absorber spring. The force is proportional to the displacement.
+* **Bump Damping [N/(m/s)]** - The bump damping ratio of the shock absorber damper.
+* **Rebound Damping[N/(m/s)]** - The rebound damping ratio of the shock absorber damper.
 
 ![](https://github.com/raving-bots/expansim-docs/blob/main/images/xsim_suspension_shock_absorber.png)
 
