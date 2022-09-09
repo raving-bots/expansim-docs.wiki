@@ -3,7 +3,7 @@ The simulation is based on iterative algorithms that update the physics state in
 # Steering
 
 * **Base Angle [deg]** - The mean steering angle.
-* **Steering Ratio Curve [scale]** - C.
+* **Steering Ratio Curve [scale]** - The height of the steering ratio curve. It changes the steering progression/sensitivity around 0.
 * **Ackermann [%]** - The Ackermann steering geometry: 0% - all steered wheels have the same steering angle, 100% - all wheel steering radiuses intersect in one point.
 
 ![](https://github.com/raving-bots/expansim-docs/blob/main/images/xsim_steering_angle.png)
