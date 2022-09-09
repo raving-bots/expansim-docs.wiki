@@ -24,6 +24,8 @@ The shock absorber connects the wheel hub with the vehicle body.
 
 ## Anti-Roll Bar
 
+![](https://github.com/raving-bots/expansim-docs/blob/main/images/xsim_suspension_anti-roll_bar.png)
+
 # Brake
 
 * **Service [Nm]** - The torque of the service brake.
