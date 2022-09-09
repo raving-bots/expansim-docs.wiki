@@ -28,7 +28,7 @@ The shock absorber connects the wheel hub with the vehicle body.
 
 ## Anti-Roll Bar
 
-The anti-roll bar is a virtual line that connects the opposite wheels. At each end, it is connected to a wheel using a linear spring-damper joint so that the wheel is attracted to the anti-roll bar end. The virtual anti-roll bar can only move vertically without rotation in relation to the vehicle body.
+The anti-roll bar is a virtual line that connects the opposite wheels. At each end, it is connected to a wheel using a linear spring-damper joint. The wheel and the anti-roll bar are attracted to each other. The virtual anti-roll bar can only move vertically without rotation in relation to the vehicle body.
 
 * **Stiffness [N/m]** - The stiffness factor of the anti-roll bar between connected wheels.
 * **Damping [N/(m/s)]** - The damping factor of the anti-roll bar between connected wheels.
